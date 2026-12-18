@@ -1,0 +1,6 @@
+{
+  "realms": [
+    { "id": "home", "name": "The Hearth", "emblem": "🔥", "console": "Home - Dream Machine", "protectConsole": "Home-NVR" },
+    { "id": "lake", "name": "The Lake House", "emblem": "⚓", "console": "Lake - Dream Machine", "lat": 47.6, "lon": -122.3, "place": "Lakeside" }
+  ]
+}

@@ -1,0 +1,6 @@
+.env
+node_modules/
+data/
+# per-install config (console names, places); copy realms.example.json
+realms.json
+.DS_Store

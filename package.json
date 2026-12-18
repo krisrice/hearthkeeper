@@ -1,0 +1,15 @@
+{
+  "name": "hearthkeeper",
+  "version": "0.1.0",
+  "description": "House dashboard styled as a D&D party sheet: UniFi network + Protect cameras + weather + news",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "DEMO=1 node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
